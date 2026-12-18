@@ -24,10 +24,18 @@ function init() {
     el('#sound').setAttribute('aria-pressed', String(ctx.state === 'running'));
   };
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Layer positions in percent of the stack width, from the sesame bun down.
+  const layers = all('.stack img');
+  const closed = [0, 32, 44, 61, 83];
+  const open = [0, 46, 75, 107, 144];
   const scroll = () => {
     const y = el('article').getBoundingClientRect().top;
     const t = Math.max(0, Math.min(1, -y / innerHeight));
-    all('.stack img').forEach((img, i) => img.style.top = ([74, 56, 41, 31, 0][4 - i] - 50) * (1 - t) * .1 + ([74, 56, 41, 31, 0][4 - i] * (1 - t) + [124, 92, 65, 41, 0][4 - i] * t) - (50 + 27 * t) + '%');
+    layers.forEach((img, i) => {
+      const top = (closed[i] - 55) * (1 - t) + (open[i] - 86) * t;
+      img.style.top = top + '%';
+      img.style.zIndex = String(layers.length - i);
+    });
     if (!reduce) el('.photo').style.transform = 'translateY(' + Math.min(scrollY, innerHeight) * .22 + 'px)';
   };
   scroll();
