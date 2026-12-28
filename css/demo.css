@@ -65,8 +65,15 @@ body.valley {
 .valley-dpad [data-action="left"] { grid-column: 1; grid-row: 2; }
 .valley-dpad [data-action="down"] { grid-column: 2; grid-row: 2; }
 .valley-dpad [data-action="right"] { grid-column: 3; grid-row: 2; }
-.valley-controls button {
+.valley-controls button, .valley-controls button *,
+.snow-controls button, .snow-controls button * {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
   touch-action: none;
+}
+.valley-controls button {
   border: 1px solid #aeb38b;
   border-radius: 9px;
   background: #3b465c;
@@ -267,7 +274,6 @@ body.valley {
 @media (max-width:600px) { .bus-caption { font-size:25px; } .bus-journey button { font-size:22px; } }
 .winter-scene canvas { max-height: 65%; }
 .snow-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
-.snow-controls button { touch-action: none; user-select: none; }
 .snow-ride .bus-caption { min-height: 48px; }
 .winter-story h2, .winter-story .bus-caption, .winter-story button { flex-shrink: 0; }
 .winter-story canvas { min-height: 0; }
@@ -411,3 +417,19 @@ body.valley:has(.story-picker)::after {
   .story-card .story-art { aspect-ratio: 1.94; }
   .story-card h2 { margin: 8px 0; }
 }
+.story-camp{--frame:#638a79;--accent:#ffdf91;background:#173937}
+.story-camp .story-art{background-image:url("../demo/camp/cover.webp")}
+.story-camp .story-art::after{background:radial-gradient(#ffe69a 1px,transparent 2px) 0 0/47px 63px}
+@media(min-width:761px){.story-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.camp-book{overflow:auto;align-content:start;max-height:96%;touch-action:pan-y}
+.camp-book img{width:100%;height:auto;image-rendering:pixelated}
+.camp-book .zoom{position:fixed;inset:8%;z-index:2}
+.camp-book .zoom img{height:auto}
+.camp-book p{grid-column:1/-1;margin:0;color:#ffdfaa}
+.story-card{display:flex;flex-direction:column}
+.story-actions{margin-top:auto}
+.story-art{flex-shrink:0}
+.valley-header h1{touch-action:manipulation}
+.camp-book button:nth-child(11),.camp-book button:last-child{grid-column:auto}
+.camp-book button:first-of-type{grid-column:1/-1;min-height:44px}
+@media(max-width:500px){.turkey .guide-time:has(button:nth-of-type(3)){font-size:12px;gap:4px;flex-wrap:wrap}.camp-book{grid-template-columns:repeat(2,1fr)}.camp-book button,.camp-book p{font-size:21px}}
