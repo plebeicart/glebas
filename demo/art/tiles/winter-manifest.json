@@ -1,0 +1,2108 @@
+[
+  {
+    "type": "tilesets",
+    "name": "winter-grass-0.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-paving-0.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-road-0.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-grass-1.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-paving-1.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-road-1.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-grass-2.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-paving-2.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-road-2.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-crosswalk.pass",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-roadline.pass",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-tree-a",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-tree-b",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bush",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bench",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-lamp",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-planter",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-2-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-3-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-2-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-3-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-0-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-1-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-2-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-3-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-2-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-3-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-2-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-3-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-0-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-1-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-2-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-3-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-2-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-3-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-2-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-3-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-0-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-1-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-2-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-3-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bus-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bus-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bus-2-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bus-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bus-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bus-2-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-car-blue-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-car-blue-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-car-red-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-car-red-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-stop-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-stop-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-stop-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-stop-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-bk-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-bk-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-ro-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-ro-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-cinema-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-cinema-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-shops-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-shops-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-wc-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-wc-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-info-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-info-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-2-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-3-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-4-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-5-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-6-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-2-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-3-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-4-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-5-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-6-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-0-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-1-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-2-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-3-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-4-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-5-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-6-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-0-3",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-1-3",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-2-3",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-3-3",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-4-3",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-5-3",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-6-3",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-0-4",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-1-4",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-2-4",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-3-4",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-4-4",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-5-4",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-6-4",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garage-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garage-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garage-2-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garage-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garage-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garage-2-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-fence",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-drift",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-pond",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-gazebo",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sport",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-wood-0.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-wood-1.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-wood-2.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-wall",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-rug.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-city",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-window",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-computer",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-shelf",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-bed-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-bed-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-bed-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-bed-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-chair",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-lamp",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "cartoon-screen",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-snowmobile",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-workstation-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-workstation-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-armchair-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-armchair-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-armchair-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-armchair-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-long-bed-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-long-bed-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-long-bed-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-long-bed-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-long-bed-0-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-long-bed-1-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garden-pond-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garden-pond-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        624,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-fence-side",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        624,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-sloped-ceiling-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        624,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-sloped-ceiling-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        624,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-sloped-ceiling-2-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        624,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-sloped-ceiling-3-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        624,
+        48,
+        48
+      ]
+    }
+  }
+]

@@ -1,0 +1,551 @@
+[
+  {
+    "type": "characters",
+    "name": "driver",
+    "src": "demo/art/characters/driver.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "driver",
+    "src": "demo/art/portraits/driver.png"
+  },
+  {
+    "type": "characters",
+    "name": "promoter",
+    "src": "demo/art/characters/promoter.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "promoter",
+    "src": "demo/art/portraits/promoter.png"
+  },
+  {
+    "type": "characters",
+    "name": "passenger-woman",
+    "src": "demo/art/characters/passenger-woman.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "passenger-woman",
+    "src": "demo/art/portraits/passenger-woman.png"
+  },
+  {
+    "type": "characters",
+    "name": "passenger-man",
+    "src": "demo/art/characters/passenger-man.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "passenger-man",
+    "src": "demo/art/portraits/passenger-man.png"
+  },
+  {
+    "type": "characters",
+    "name": "resident-senior",
+    "src": "demo/art/characters/resident-senior.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "resident-senior",
+    "src": "demo/art/portraits/resident-senior.png"
+  },
+  {
+    "type": "characters",
+    "name": "resident-red",
+    "src": "demo/art/characters/resident-red.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "resident-red",
+    "src": "demo/art/portraits/resident-red.png"
+  },
+  {
+    "type": "characters",
+    "name": "resident-blue",
+    "src": "demo/art/characters/resident-blue.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "resident-blue",
+    "src": "demo/art/portraits/resident-blue.png"
+  },
+  {
+    "type": "characters",
+    "name": "resident-hat",
+    "src": "demo/art/characters/resident-hat.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "resident-hat",
+    "src": "demo/art/portraits/resident-hat.png"
+  },
+  {
+    "type": "characters",
+    "name": "bk-cashier",
+    "src": "demo/art/characters/bk-cashier.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "bk-cashier",
+    "src": "demo/art/portraits/bk-cashier.png"
+  },
+  {
+    "type": "characters",
+    "name": "bk-cook",
+    "src": "demo/art/characters/bk-cook.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "bk-cook",
+    "src": "demo/art/portraits/bk-cook.png"
+  },
+  {
+    "type": "characters",
+    "name": "rostics-cashier",
+    "src": "demo/art/characters/rostics-cashier.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "rostics-cashier",
+    "src": "demo/art/portraits/rostics-cashier.png"
+  },
+  {
+    "type": "characters",
+    "name": "rostics-cook",
+    "src": "demo/art/characters/rostics-cook.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "rostics-cook",
+    "src": "demo/art/portraits/rostics-cook.png"
+  },
+  {
+    "type": "characters",
+    "name": "guard",
+    "src": "demo/art/characters/guard.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "guard",
+    "src": "demo/art/portraits/guard.png"
+  },
+  {
+    "type": "characters",
+    "name": "cleaner",
+    "src": "demo/art/characters/cleaner.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "cleaner",
+    "src": "demo/art/portraits/cleaner.png"
+  },
+  {
+    "type": "characters",
+    "name": "ticket-agent",
+    "src": "demo/art/characters/ticket-agent.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "ticket-agent",
+    "src": "demo/art/portraits/ticket-agent.png"
+  },
+  {
+    "type": "characters",
+    "name": "concessions",
+    "src": "demo/art/characters/concessions.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "concessions",
+    "src": "demo/art/portraits/concessions.png"
+  },
+  {
+    "type": "characters",
+    "name": "shopper-pink",
+    "src": "demo/art/characters/shopper-pink.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "shopper-pink",
+    "src": "demo/art/portraits/shopper-pink.png"
+  },
+  {
+    "type": "characters",
+    "name": "shopper-green",
+    "src": "demo/art/characters/shopper-green.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8,
+        "defaultPose": "phone"
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "shopper-green",
+    "src": "demo/art/portraits/shopper-green.png"
+  },
+  {
+    "type": "characters",
+    "name": "shopper-orange",
+    "src": "demo/art/characters/shopper-orange.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "shopper-orange",
+    "src": "demo/art/portraits/shopper-orange.png"
+  },
+  {
+    "type": "characters",
+    "name": "shopper-glasses",
+    "src": "demo/art/characters/shopper-glasses.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "shopper-glasses",
+    "src": "demo/art/portraits/shopper-glasses.png"
+  },
+  {
+    "type": "characters",
+    "name": "teen-cap",
+    "src": "demo/art/characters/teen-cap.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "teen-cap",
+    "src": "demo/art/portraits/teen-cap.png"
+  },
+  {
+    "type": "characters",
+    "name": "visitor-violet",
+    "src": "demo/art/characters/visitor-violet.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "visitor-violet",
+    "src": "demo/art/portraits/visitor-violet.png"
+  },
+  {
+    "type": "characters",
+    "name": "visitor-tan",
+    "src": "demo/art/characters/visitor-tan.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "visitor-tan",
+    "src": "demo/art/portraits/visitor-tan.png"
+  },
+  {
+    "type": "characters",
+    "name": "visitor-scarf",
+    "src": "demo/art/characters/visitor-scarf.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "visitor-scarf",
+    "src": "demo/art/portraits/visitor-scarf.png"
+  },
+  {
+    "type": "characters",
+    "name": "seated-customer",
+    "src": "demo/art/characters/seated-customer.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8,
+        "defaultPose": "sit"
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "seated-customer",
+    "src": "demo/art/portraits/seated-customer.png"
+  },
+  {
+    "type": "characters",
+    "name": "seated-guest",
+    "src": "demo/art/characters/seated-guest.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8,
+        "defaultPose": "sit"
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "seated-guest",
+    "src": "demo/art/portraits/seated-guest.png"
+  }
+]

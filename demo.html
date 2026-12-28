@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru" class="operation-shell">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Глеб и Лера: операция «Горничная»</title>
+  <link rel="icon" type="image/svg+xml" href="img/system/rpgatlas-logo.svg">
+  <link rel="stylesheet" href="css/play.css">
+  <link rel="stylesheet" href="css/demo.css">
+</head>
+<body class="valley">
+  <header class="valley-header">
+    <h1>Глеб и Лера: операция «Горничная»</h1>
+    <p>WASD / ↑↓←→ · Z / Enter — действие · Esc — меню</p>
+  </header>
+  <div class="guide-time">
+    <img src="demo/food/icon-clock.png" alt="">
+    <span>Таймер</span><strong id="guide-timer">—</strong>
+    <div id="guide-toast" role="status" aria-live="polite"></div>
+  </div>
+  <div class="valley-layout">
+    <aside class="guide-left">
+      <section class="guide-panel"><span class="guide-label">Локация</span><h2 id="guide-location">Главное меню</h2></section>
+      <section class="guide-panel"><span class="guide-label"><img src="demo/food/icon-badge.png" alt=""> Достижения</span><strong id="guide-badges">0</strong><span> / 4</span></section>
+    </aside>
+    <main class="valley-game" aria-label="Игровое поле">
+      <div id="stage">
+        <canvas id="gamecanvas" aria-label="Карта города"></canvas>
+        <p id="demo-loading" role="status">Загрузка операции…</p>
+      </div>
+    </main>
+    <aside class="guide-right">
+      <section class="guide-panel"><span class="guide-label">Текущая глава</span><h2 id="guide-chapter">Приключение</h2></section>
+      <section class="guide-panel"><span class="guide-label"><img src="demo/food/icon-quest.png" alt=""> Задание</span><p id="guide-objective">—</p><small id="guide-phase"></small></section>
+    </aside>
+  </div>
+  <nav class="valley-controls" aria-label="Игровое управление">
+    <div class="valley-dpad">
+      <button type="button" data-action="up" aria-label="Вверх">↑</button>
+      <button type="button" data-action="left" aria-label="Влево">←</button>
+      <button type="button" data-action="down" aria-label="Вниз">↓</button>
+      <button type="button" data-action="right" aria-label="Вправо">→</button>
+    </div>
+    <div class="valley-actions">
+      <button type="button" data-action="cancel">Меню / назад</button>
+      <button type="button" data-action="ok">Действие</button>
+    </div>
+  </nav>
+  <script src="js/assets.js"></script>
+  <script src="js/runtime/messages.js"></script>
+  <script src="js/runtime/input.js"></script>
+  <script src="js/sfx.js"></script>
+  <script src="js/plugins.js"></script>
+  <script src="js/data.js"></script>
+  <script>
+    window.RPGAtlasDeps = { Assets, AtlasBuiltins: window.AtlasBuiltins, DataDefaults: window.DataDefaults, Music: window.Music, RA: window.RA, Sfx: window.Sfx };
+  </script>
+  <script src="js/quests.js"></script>
+  <script src="js/journal-view.js"></script>
+  <script type="module" src="./assets/demo-UMPRPAQN.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+[
+  {
+    "mapId": 1,
+    "eventId": 101,
+    "waypoints": [
+      [
+        5,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "pose": null
+  },
+  {
+    "mapId": 1,
+    "eventId": 102,
+    "waypoints": [],
+    "pose": "phone"
+  },
+  {
+    "mapId": 1,
+    "eventId": 104,
+    "waypoints": [
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        5,
+        11
+      ]
+    ],
+    "pose": null
+  },
+  {
+    "mapId": 1,
+    "eventId": 106,
+    "waypoints": [],
+    "pose": "sit"
+  },
+  {
+    "mapId": 4,
+    "eventId": 105,
+    "waypoints": [],
+    "pose": "sit"
+  },
+  {
+    "mapId": 4,
+    "eventId": 106,
+    "waypoints": [],
+    "pose": "sit"
+  },
+  {
+    "mapId": 4,
+    "eventId": 108,
+    "waypoints": [],
+    "pose": "phone"
+  },
+  {
+    "mapId": 4,
+    "eventId": 109,
+    "waypoints": [
+      [
+        16,
+        10
+      ],
+      [
+        16,
+        11
+      ],
+      [
+        16,
+        10
+      ],
+      [
+        16,
+        9
+      ]
+    ],
+    "pose": null
+  },
+  {
+    "mapId": 4,
+    "eventId": 112,
+    "waypoints": [],
+    "pose": "phone"
+  },
+  {
+    "mapId": 2,
+    "eventId": 102,
+    "waypoints": [],
+    "pose": "sit"
+  },
+  {
+    "mapId": 2,
+    "eventId": 103,
+    "waypoints": [],
+    "pose": "sit"
+  },
+  {
+    "mapId": 3,
+    "eventId": 104,
+    "waypoints": [],
+    "pose": "sit"
+  },
+  {
+    "mapId": 6,
+    "eventId": 102,
+    "waypoints": [],
+    "pose": "phone"
+  },
+  {
+    "mapId": 6,
+    "eventId": 103,
+    "waypoints": [
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        3,
+        9
+      ]
+    ],
+    "pose": null
+  },
+  {
+    "mapId": 8,
+    "eventId": 101,
+    "waypoints": [],
+    "pose": "sit"
+  },
+  {
+    "mapId": 8,
+    "eventId": 102,
+    "waypoints": [],
+    "pose": "sit"
+  },
+  {
+    "mapId": 8,
+    "eventId": 103,
+    "waypoints": [],
+    "pose": "sit"
+  },
+  {
+    "mapId": 8,
+    "eventId": 104,
+    "waypoints": [],
+    "pose": "sit"
+  }
+]

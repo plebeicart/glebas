@@ -1,0 +1,1406 @@
+[
+  {
+    "type": "tilesets",
+    "name": "grass-0.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "paving-0.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "road-0.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "floor-0.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "carpet-0.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "grass-1.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "paving-1.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "road-1.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "floor-1.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "carpet-1.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "grass-2.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "paving-2.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "road-2.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "floor-2.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "carpet-2.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "crosswalk.pass",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "roadline.pass",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "wall",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "brick",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "tree-a",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "tree-b",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bush",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bench",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "lamp",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "planter",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bin",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "glass",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "counter-bk",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "counter-rostics",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "counter-mall",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "register",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "table",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "chair",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "poster-a",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "poster-b",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sink",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "toilet",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "door",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "seat",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "screen",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "stall",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "shelf",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "menu-bk",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "menu-rostics",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "popcorn-counter",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-2-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-3-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-0-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-1-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-2-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-3-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-0-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-1-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-2-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-3-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-2-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-3-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-0-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-1-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-2-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-3-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-0-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-1-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-2-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-3-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-2-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-3-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-0-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-1-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-2-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-3-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-0-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-1-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-2-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-3-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bus-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bus-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bus-2-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bus-0-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bus-1-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bus-2-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "car-blue-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "car-blue-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "car-red-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "car-red-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "stop-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "stop-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "stop-0-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "stop-1-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-bk-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-bk-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-ro-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-ro-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-cinema-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-cinema-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-shops-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-shops-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-wc-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-wc-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-info-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-info-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        384,
+        48,
+        48
+      ]
+    }
+  }
+]

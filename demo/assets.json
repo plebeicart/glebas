@@ -1,0 +1,4217 @@
+[
+  {
+    "type": "audio",
+    "name": "driftwood-theme",
+    "src": "img/packs/driftwood-starter/audio.driftwood-theme.wav",
+    "kind": "bgm"
+  },
+  {
+    "type": "audio",
+    "name": "deepwood-theme",
+    "src": "img/packs/driftwood-starter/audio.deepwood-theme.wav",
+    "kind": "bgm"
+  },
+  {
+    "type": "tilesets",
+    "name": "grass-0.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "paving-0.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "road-0.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "floor-0.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "carpet-0.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "grass-1.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "paving-1.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "road-1.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "floor-1.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "carpet-1.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "grass-2.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "paving-2.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "road-2.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "floor-2.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "carpet-2.terrain",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "crosswalk.pass",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "roadline.pass",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "wall",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "brick",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "tree-a",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "tree-b",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bush",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bench",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "lamp",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "planter",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bin",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "glass",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "counter-bk",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "counter-rostics",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "counter-mall",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "register",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "table",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "chair",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "poster-a",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "poster-b",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sink",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "toilet",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "door",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "seat",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "screen",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "stall",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "shelf",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "menu-bk",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "menu-rostics",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "popcorn-counter",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-2-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-3-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-0-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-1-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-2-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-3-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-0-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-1-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-2-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-red-3-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-2-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-3-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-0-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-1-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-2-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-3-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-0-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-1-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-2-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-blue-3-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-2-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-3-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-0-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-1-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-2-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-3-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-0-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-1-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-2-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "house-green-3-2",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bus-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bus-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bus-2-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bus-0-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bus-1-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "bus-2-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "car-blue-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "car-blue-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "car-red-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "car-red-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "stop-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "stop-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "stop-0-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "stop-1-1",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-bk-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        0,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-bk-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        48,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-ro-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        96,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-ro-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        144,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-cinema-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        192,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-cinema-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        240,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-shops-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        288,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-shops-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        336,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-wc-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        384,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-wc-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        432,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-info-0-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        480,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "sign-info-1-0",
+    "src": "demo/art/tiles/world.png",
+    "meta": {
+      "rect": [
+        528,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "characters",
+    "name": "driver",
+    "src": "demo/art/characters/driver.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "driver",
+    "src": "demo/art/portraits/driver.png"
+  },
+  {
+    "type": "characters",
+    "name": "promoter",
+    "src": "demo/art/characters/promoter.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "promoter",
+    "src": "demo/art/portraits/promoter.png"
+  },
+  {
+    "type": "characters",
+    "name": "passenger-woman",
+    "src": "demo/art/characters/passenger-woman.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "passenger-woman",
+    "src": "demo/art/portraits/passenger-woman.png"
+  },
+  {
+    "type": "characters",
+    "name": "passenger-man",
+    "src": "demo/art/characters/passenger-man.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "passenger-man",
+    "src": "demo/art/portraits/passenger-man.png"
+  },
+  {
+    "type": "characters",
+    "name": "resident-senior",
+    "src": "demo/art/characters/resident-senior.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "resident-senior",
+    "src": "demo/art/portraits/resident-senior.png"
+  },
+  {
+    "type": "characters",
+    "name": "resident-red",
+    "src": "demo/art/characters/resident-red.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "resident-red",
+    "src": "demo/art/portraits/resident-red.png"
+  },
+  {
+    "type": "characters",
+    "name": "resident-blue",
+    "src": "demo/art/characters/resident-blue.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "resident-blue",
+    "src": "demo/art/portraits/resident-blue.png"
+  },
+  {
+    "type": "characters",
+    "name": "resident-hat",
+    "src": "demo/art/characters/resident-hat.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "resident-hat",
+    "src": "demo/art/portraits/resident-hat.png"
+  },
+  {
+    "type": "characters",
+    "name": "bk-cashier",
+    "src": "demo/art/characters/bk-cashier.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "bk-cashier",
+    "src": "demo/art/portraits/bk-cashier.png"
+  },
+  {
+    "type": "characters",
+    "name": "bk-cook",
+    "src": "demo/art/characters/bk-cook.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "bk-cook",
+    "src": "demo/art/portraits/bk-cook.png"
+  },
+  {
+    "type": "characters",
+    "name": "rostics-cashier",
+    "src": "demo/art/characters/rostics-cashier.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "rostics-cashier",
+    "src": "demo/art/portraits/rostics-cashier.png"
+  },
+  {
+    "type": "characters",
+    "name": "rostics-cook",
+    "src": "demo/art/characters/rostics-cook.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "rostics-cook",
+    "src": "demo/art/portraits/rostics-cook.png"
+  },
+  {
+    "type": "characters",
+    "name": "guard",
+    "src": "demo/art/characters/guard.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "guard",
+    "src": "demo/art/portraits/guard.png"
+  },
+  {
+    "type": "characters",
+    "name": "cleaner",
+    "src": "demo/art/characters/cleaner.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "cleaner",
+    "src": "demo/art/portraits/cleaner.png"
+  },
+  {
+    "type": "characters",
+    "name": "ticket-agent",
+    "src": "demo/art/characters/ticket-agent.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "ticket-agent",
+    "src": "demo/art/portraits/ticket-agent.png"
+  },
+  {
+    "type": "characters",
+    "name": "concessions",
+    "src": "demo/art/characters/concessions.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "concessions",
+    "src": "demo/art/portraits/concessions.png"
+  },
+  {
+    "type": "characters",
+    "name": "shopper-pink",
+    "src": "demo/art/characters/shopper-pink.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "shopper-pink",
+    "src": "demo/art/portraits/shopper-pink.png"
+  },
+  {
+    "type": "characters",
+    "name": "shopper-green",
+    "src": "demo/art/characters/shopper-green.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8,
+        "defaultPose": "phone"
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "shopper-green",
+    "src": "demo/art/portraits/shopper-green.png"
+  },
+  {
+    "type": "characters",
+    "name": "shopper-orange",
+    "src": "demo/art/characters/shopper-orange.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "shopper-orange",
+    "src": "demo/art/portraits/shopper-orange.png"
+  },
+  {
+    "type": "characters",
+    "name": "shopper-glasses",
+    "src": "demo/art/characters/shopper-glasses.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "shopper-glasses",
+    "src": "demo/art/portraits/shopper-glasses.png"
+  },
+  {
+    "type": "characters",
+    "name": "teen-cap",
+    "src": "demo/art/characters/teen-cap.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "teen-cap",
+    "src": "demo/art/portraits/teen-cap.png"
+  },
+  {
+    "type": "characters",
+    "name": "visitor-violet",
+    "src": "demo/art/characters/visitor-violet.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "visitor-violet",
+    "src": "demo/art/portraits/visitor-violet.png"
+  },
+  {
+    "type": "characters",
+    "name": "visitor-tan",
+    "src": "demo/art/characters/visitor-tan.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "visitor-tan",
+    "src": "demo/art/portraits/visitor-tan.png"
+  },
+  {
+    "type": "characters",
+    "name": "visitor-scarf",
+    "src": "demo/art/characters/visitor-scarf.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "visitor-scarf",
+    "src": "demo/art/portraits/visitor-scarf.png"
+  },
+  {
+    "type": "characters",
+    "name": "seated-customer",
+    "src": "demo/art/characters/seated-customer.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8,
+        "defaultPose": "sit"
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "seated-customer",
+    "src": "demo/art/portraits/seated-customer.png"
+  },
+  {
+    "type": "characters",
+    "name": "seated-guest",
+    "src": "demo/art/characters/seated-guest.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8,
+        "defaultPose": "sit"
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "seated-guest",
+    "src": "demo/art/portraits/seated-guest.png"
+  },
+  {
+    "type": "characters",
+    "name": "gleb",
+    "src": "demo/art/characters/gleb.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "gleb-neutral",
+    "src": "demo/art/portraits/gleb-neutral.png"
+  },
+  {
+    "type": "facesets",
+    "name": "gleb-happy",
+    "src": "demo/art/portraits/gleb-happy.png"
+  },
+  {
+    "type": "facesets",
+    "name": "gleb-laugh",
+    "src": "demo/art/portraits/gleb-laugh.png"
+  },
+  {
+    "type": "facesets",
+    "name": "gleb-surprise",
+    "src": "demo/art/portraits/gleb-surprise.png"
+  },
+  {
+    "type": "facesets",
+    "name": "gleb-fear",
+    "src": "demo/art/portraits/gleb-fear.png"
+  },
+  {
+    "type": "facesets",
+    "name": "gleb-annoyed",
+    "src": "demo/art/portraits/gleb-annoyed.png"
+  },
+  {
+    "type": "facesets",
+    "name": "gleb-confused",
+    "src": "demo/art/portraits/gleb-confused.png"
+  },
+  {
+    "type": "facesets",
+    "name": "gleb-embarrassed",
+    "src": "demo/art/portraits/gleb-embarrassed.png"
+  },
+  {
+    "type": "facesets",
+    "name": "gleb-tired",
+    "src": "demo/art/portraits/gleb-tired.png"
+  },
+  {
+    "type": "facesets",
+    "name": "gleb",
+    "src": "demo/art/portraits/gleb-neutral.png"
+  },
+  {
+    "type": "characters",
+    "name": "lera",
+    "src": "demo/art/characters/lera.png",
+    "meta": {
+      "columns": 9,
+      "animation": {
+        "walkFrames": 4,
+        "idle": 4,
+        "blink": 5,
+        "phone": 6,
+        "interact": 7,
+        "sit": 8
+      }
+    }
+  },
+  {
+    "type": "facesets",
+    "name": "lera-neutral",
+    "src": "demo/art/portraits/lera-neutral.png"
+  },
+  {
+    "type": "facesets",
+    "name": "lera-happy",
+    "src": "demo/art/portraits/lera-happy.png"
+  },
+  {
+    "type": "facesets",
+    "name": "lera-laugh",
+    "src": "demo/art/portraits/lera-laugh.png"
+  },
+  {
+    "type": "facesets",
+    "name": "lera-surprise",
+    "src": "demo/art/portraits/lera-surprise.png"
+  },
+  {
+    "type": "facesets",
+    "name": "lera-fear",
+    "src": "demo/art/portraits/lera-fear.png"
+  },
+  {
+    "type": "facesets",
+    "name": "lera-annoyed",
+    "src": "demo/art/portraits/lera-annoyed.png"
+  },
+  {
+    "type": "facesets",
+    "name": "lera-confused",
+    "src": "demo/art/portraits/lera-confused.png"
+  },
+  {
+    "type": "facesets",
+    "name": "lera-embarrassed",
+    "src": "demo/art/portraits/lera-embarrassed.png"
+  },
+  {
+    "type": "facesets",
+    "name": "lera-tired",
+    "src": "demo/art/portraits/lera-tired.png"
+  },
+  {
+    "type": "facesets",
+    "name": "lera",
+    "src": "demo/art/portraits/lera-neutral.png"
+  },
+  {
+    "type": "audio",
+    "name": "winter-evening",
+    "src": "demo/art/winter-evening.wav",
+    "kind": "bgm"
+  },
+  {
+    "type": "audio",
+    "name": "snow-ride",
+    "src": "demo/art/snow-ride.wav",
+    "kind": "bgm"
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-grass-0.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-paving-0.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-road-0.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-grass-1.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-paving-1.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-road-1.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-grass-2.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-paving-2.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-road-2.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-crosswalk.pass",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-roadline.pass",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-tree-a",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        0,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-tree-b",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bush",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bench",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-lamp",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-planter",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-2-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-3-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        48,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-2-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-3-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-0-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-1-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-2-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-red-3-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-2-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-3-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        96,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-2-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-3-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-0-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-1-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-2-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-blue-3-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-2-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-3-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        144,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-2-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-3-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-0-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-1-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-2-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-house-green-3-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bus-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bus-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bus-2-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bus-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bus-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-bus-2-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        192,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-car-blue-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-car-blue-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-car-red-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-car-red-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-stop-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-stop-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-stop-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-stop-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-bk-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-bk-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-ro-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-ro-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        240,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-cinema-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-cinema-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-shops-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-shops-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-wc-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-wc-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-info-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sign-info-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-2-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-3-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        288,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-4-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-5-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-6-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-2-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-3-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-4-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-5-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-6-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-0-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-1-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        336,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-2-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-3-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-4-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-5-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-6-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-0-3",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-1-3",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-2-3",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-3-3",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-4-3",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-5-3",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-6-3",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        384,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-0-4",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-1-4",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-2-4",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-3-4",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-4-4",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-5-4",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-home-6-4",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garage-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garage-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garage-2-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garage-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garage-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        432,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garage-2-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-fence",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-drift",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-pond",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-gazebo",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-sport",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-wood-0.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-wood-1.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-wood-2.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-wall",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-rug.terrain",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-city",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        480,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-window",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-computer",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-shelf",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-bed-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-bed-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-bed-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-bed-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-chair",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-lamp",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "cartoon-screen",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-snowmobile",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-workstation-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        528,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-workstation-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-armchair-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-armchair-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-armchair-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-armchair-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-long-bed-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-long-bed-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        288,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-long-bed-0-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        336,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-long-bed-1-1",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        384,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-long-bed-0-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        432,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-long-bed-1-2",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        480,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garden-pond-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        528,
+        576,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-garden-pond-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        0,
+        624,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "winter-fence-side",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        48,
+        624,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-sloped-ceiling-0-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        96,
+        624,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-sloped-ceiling-1-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        144,
+        624,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-sloped-ceiling-2-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        192,
+        624,
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "type": "tilesets",
+    "name": "room-sloped-ceiling-3-0",
+    "src": "demo/art/tiles/winter.png",
+    "meta": {
+      "rect": [
+        240,
+        624,
+        48,
+        48
+      ]
+    }
+  }
+]
